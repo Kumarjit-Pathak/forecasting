@@ -1,0 +1,467 @@
+# ============================================================================
+# FORECASTING TUTORIAL - .GITIGNORE
+# ============================================================================
+# Comprehensive gitignore for Python ML/DL project
+# Last updated: 2025-11-13
+# ============================================================================
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+.claude
+forecasting_tutorial
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ============================================================================
+# UV SPECIFIC
+# ============================================================================
+uv.lock
+.uv/
+
+# ============================================================================
+# MACHINE LEARNING / DATA SCIENCE
+# ============================================================================
+
+# Jupyter Notebook outputs
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Model files
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pb
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.tflite
+*.mlmodel
+
+# Model directories
+models/
+saved_models/
+checkpoints/
+model_checkpoints/
+lightning_logs/
+
+# Dataset files (large)
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+!data/sales_data.csv
+# Keep only the original sales data, exclude extended/processed versions
+data/sales_data_extended.csv
+data/processed/
+data/raw/
+data/interim/
+data/external/
+
+# Weights and embeddings
+*.npy
+*.npz
+*.safetensors
+embeddings/
+
+# Large data files
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# ============================================================================
+# MLOPS & EXPERIMENT TRACKING
+# ============================================================================
+
+# MLflow
+mlruns/
+mlartifacts/
+.mlflow/
+
+# Weights & Biases
+wandb/
+
+# TensorBoard
+logs/
+tensorboard/
+runs/
+
+# DVC (Data Version Control)
+.dvc/
+*.dvc
+
+# Prefect
+.prefect/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+dags/__pycache__/
+
+# ============================================================================
+# DEEP LEARNING FRAMEWORKS
+# ============================================================================
+
+# PyTorch
+*.pth
+*.pt
+lightning_logs/
+torch_extensions/
+
+# TensorFlow
+*.pb
+saved_model/
+checkpoints/
+tf_logs/
+
+# Keras
+*.h5
+*.keras
+
+# ONNX
+*.onnx
+
+# ============================================================================
+# CLOUD & DEPLOYMENT
+# ============================================================================
+
+# AWS
+.aws/
+*.pem
+
+# Google Cloud
+.gcloud/
+*.json
+!pyproject.toml
+
+# Azure
+.azure/
+
+# Docker
+*.dockerfile.swp
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# ============================================================================
+# IDE & EDITORS
+# ============================================================================
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Output directories
+outputs/
+results/
+plots/
+figures/
+visualizations/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Cache directories
+.cache/
+cache/
+__cache__/
+
+# Logs
+*.log
+logs/
+log/
+
+# Secrets and credentials
+secrets/
+credentials/
+*.key
+*.secret
+.env.local
+.env.*.local
+
+# Generated documentation
+docs/_build/
+site/
+
+# Profiling
+*.prof
+*.lprof
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================================
+# NOTEBOOKS (OPTIONAL - UNCOMMENT IF NEEDED)
+# ============================================================================
+# Uncomment these if you want to ignore notebook outputs but keep the notebooks
+# Useful for version control to avoid large diffs
+
+# Jupyter notebook outputs (keep notebooks, ignore outputs)
+# *.ipynb
+# !data_extention.ipynb
+# !notebooks/*.ipynb
+
+# ============================================================================
+# MARKDOWN FILES (only track README.md)
+# ============================================================================
+*.md
+!README.md
+
+# ============================================================================
+# KEEP THESE FILES
+# ============================================================================
+# Explicitly keep important files that might match ignore patterns
+
+!.gitignore
+!README.md
+!requirements.txt
+!requirements-minimal.txt
+!environment.yml
+!pyproject.toml
+!setup_uv.bat
+!setup_uv.sh
+!validate_installation.py
+!data_extention.ipynb
+
+# ============================================================================
+# CUSTOM RULES
+# ============================================================================
+# Add your custom ignore rules below
+
+# Extended datasets (keep original only)
+*_extended.csv
+*_processed.csv
+*_augmented.csv
+
+# Model artifacts
+*.model
+*.weights
+
+# Experiment configs (if auto-generated)
+experiments/runs_*/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Test outputs
+test_outputs/
+test_results/
+
+# ============================================================================
+# END OF .GITIGNORE
+# ============================================================================
